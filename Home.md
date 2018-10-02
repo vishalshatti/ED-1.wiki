@@ -19,7 +19,7 @@ Benefits of missile launching robot:-
 1) https://youtu.be/alyW719Mhbs
 This is a project where we can make is using a piece of wood, a thin metal rod, a nail, a runner band, a straw, and some duct tape, we can make a small missile that will launch well over 100 feet. we will need some tools such as a saw and drill as well.
 
-![](![Uploading 2.PNG…]())
+
 
 
 2) https://youtu.be/watch?v=P_13oK9xVb4
@@ -61,7 +61,9 @@ RC NERF TANK
  
 Figure 2 RC nerf tank
 The design is of full body metal,it is a full RC motion nerf tank,it is powered by a single solar panel,it also has a wireless camera which is powered by  a 9V battery as well as the solar panel,it has been mounted by a servo to the gun with a small aluminum mount and tapped threads directly into the neoplastic, so that the servo easily pulls the trigger.
-INFRARED FIGHTING TANK
+INFRARED FIGHTING TANK.
+
+![3](https://user-images.githubusercontent.com/42631666/46335017-c7ae5680-c643-11e8-9957-cf78bec3712e.PNG)
 
  
 Figure 3 INFRARED FIGHTING TANK
