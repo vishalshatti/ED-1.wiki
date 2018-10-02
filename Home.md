@@ -23,7 +23,7 @@ This is a project where we can make is using a piece of wood, a thin metal rod, 
 
 
 2) https://youtu.be/watch?v=P_13oK9xVb4
-This is a tank rocket this is a Remote control tank rocket launcher 3 barreled with a operating system from 6 DC motors power is perfect, this tank rocket launcher is a very powerful, remote controlled weapon.it also spins 360 degrees easily.
+This is a tank rocket this is a Remote control tank rocket launcher 3 barreled with an operating system from 6 DC motors power is perfect, this tank rocket launcher is a very powerful, remote-controlled weapon.it also spins 360 degrees easily.
 
 3)Files.spogel.com/abstracts/p-0461-wireless_Rocket_launch_control_system.pdf
 We can develop a launch control system for rocket launch control system that is safe, effective and robust that solves all of the problems with typical launch control systems available today. There are two types of components in the system in the system; The launch console where the system is operated from and the pad unit which gores at launch pads and supports and launch pads per pad unit.
@@ -32,19 +32,19 @@ We can develop a launch control system for rocket launch control system that is 
 we can develop an anti-aircraft missile launcher by using wood blocks, 0.5 inch PVC pipe, nichrome wire &wires of all these materials you can get them from home or junkyard and this project is cost-effective.
 
 5) https://youtu.be/TyxBTZuhTKY
-we can develop Anti-missile launcher by some simple tools like plastic board, steel pipe, 12 battery or transformer copper wire, soldering iron coil on and off switch, gear motor, super glue
+we can develop Anti-missile launcher by some simple tools like the plastic board, steel pipe, 12 battery or transformer copper wire, soldering iron coil on and off switch, gear motor, super glue
 
 6) https://youtu.be/Z9liKH2rWvE
-We can develop missile launching system by using of the most simple tools and they are plywood, metal sheet, type tube, PVC pipe two way switches and nichrome wire, almost all of the material can be found in home or junk yard.
+We can develop missile launching system by using of the most simple tools and they are plywood, metal sheet, type tube, PVC pipe two-way switches and nichrome wire, almost all of the material can be found in the home or junkyard.
 
 7) https://youtu.be/N7MK4p60Mw
-The development of missile launching system can be other materials such as some injections, plywood, nichrome wires, glue gun, DC motor, gear motor (35rpm).
+The development of the missile launching system can be other materials such as some injections, plywood, nichrome wires, glue gun, DC motor, gear motor (35rpm).
 
 8) https://youtu.be/r70km10_qBw 
-Here the making of missile launching system is in a unique way because here we can develop by using some of the materials which are common such as ply wood, glue gun, DC motor, gear motor(35 rpm), nichrome wires and the unique material is legs where children use to play as a sake of time pass here we can create missile launching system.
+Here the making of missile launching system is in a unique way because here we can develop by using some of the materials which are common such as plywood, glue gun, DC motor, gear motor(35 rpm), nichrome wires and the unique material is legs where children use to play as a sake of time pass here we can create missile launching system.
 
 9) https://youtu.be/ajiCNTFyazw
-The developed of missile launching system in thus is developed by using certain material such as Legos, remote controller, Dc motor ,gear motor, gear motor (rpm),plywood, glue gun,  wires. 
+The developed of missile launching system in thus is developed by using the certain material such as Legos, remote controller, Dc motor, gear motor, gear motor (rpm), plywood, glue gun,  wires. 
 
 
 # Existing solution: 
@@ -53,27 +53,27 @@ The existing solutions to the problem are
 
  
 Figure 1 wifi controlled tanker
-Wifi controlled tanker designed by aertsla a student of Chicago stateuniversity ,The tanker enables the user to control it via  wifi connection and has a webcam attached to it to get better perspective,Webcam is via USB connected to the wireless router and also Arduino is connected via a level shifter to the wireless route.
+Wifi controlled tanker designed by aertsla a student of Chicago state university, The tanker enables the user to control it via wifi connection and has a webcam attached to it to get the better perspective, Webcam is via USB connected to the wireless router and also Arduino is connected via a level shifter to the wireless router.
 
 
 RC NERF TANK
 
  
-Figure 2 rc nerf tank
-The design is of full body metal,it is a full RC motion nerf tank,it is powered by a single soloar panel,it also has a wireless camera which is powered by  a 9V battery as well as the solar panel,it has been mounted by a servo to the gun with a small aluminum mount and tapped threads directly into the nerfplastic,so that the servo easily pulls the trigger.
+Figure 2 RC nerf tank
+The design is of full body metal,it is a full RC motion nerf tank,it is powered by a single solar panel,it also has a wireless camera which is powered by  a 9V battery as well as the solar panel,it has been mounted by a servo to the gun with a small aluminum mount and tapped threads directly into the neoplastic, so that the servo easily pulls the trigger.
 INFRARED FIGHTING TANK
 
  
 Figure 3 INFRARED FIGHTING TANK
 
-This project is to make two infrared fighting tanks with Starter Robot Kits, some mechanical parts and electric modules. They are controlled with 2.4G wireless joystick. In this the IR acts as the mode of communication between user and the tanker, using IR is the most unique method for communication between user and machine
+This project is to make two infrared fighting tanks with Starter Robot Kits, some mechanical parts, and electric modules. They are controlled with the 2.4G wireless joystick. In this the IR acts as the mode of communication between the user and the tanker, using IR is the most unique method for communication between user and machine
 PITANK - A WEB CONTROLLED TANK WITH CANNON AND LIVE VIDEO STREAM
 
  
 Figure 4 PITANK - A WEB CONTROLLED TANK WITH CANNON AND LIVE VIDEO STREAM
 
-The PiTank is a web controller tank built for a competition at robotics club. Its main projectile are ping pong balls (up to 3m).The firing mechanism is based on a spud gun. The PiTank is controlled using a web browser and is capable of real-time video streaming. It is powered by a Raspberry Pi and an Arduino, along with a few other components.
-There is a reason even used vending machines tend to sell for surprisingly high prices: they’re neat. Most of us have fond memories of the goodies we would get from vending machines when we were kids and our parents were generous enough to give us a quarter. Mechatronics is the intersection of mechanical engineering, electrical engineering and programming and few machines embody the discipline more than the humble vending machine. There is a kit from retro built games; you can construct an actual four choice coin operated vending machine yourself for far less money than a used machine from a dirty truck stop .The frame of the kit is made of laser cut plywood. For those who are in carpentry. We must even take the time to ensure that the good side of the plywood is the side that faces out. The kit also includes hardware which we need to assemble the frame of vending machine and an LCD display information to the hungry ones. However we need to provide the electronics and other hardware to finish to build. That includes a micro controller and motors or servos. The great thing about kit built by Retro built games is that you can create whatever kind of machine you really want.
+The PiTank is a web controller tank built for a competition at robotics club. Its main projectile is ping pong balls (up to 3m). The firing mechanism is based on a spud gun. The PiTank is controlled using a web browser and is capable of real-time video streaming. It is powered by a Raspberry Pi and an Arduino, along with a few other components.
+There is a reason even used vending machines tend to sell for surprisingly high prices: they’re neat. Most of us have fond memories of the goodies we would get from vending machines when we were kids and our parents were generous enough to give us a quarter. Mechatronics is the intersection of mechanical engineering, electrical engineering and programming and few machines embody the discipline more than the humble vending machine. There is a kit from retro built games; you can construct an actual four choice coin-operated vending machine yourself for far less money than a used machine from a dirty truck stop.The frame of the kit is made of laser-cut plywood. For those who are in carpentry. We must even take the time to ensure that the good side of the plywood is the side that faces out. The kit also includes hardware which we need to assemble the frame of the vending machine and an LCD display information to the hungry ones. However we need to provide the electronics and other hardware to finish to build. That includes a microcontroller and motors or servos. The great thing about kit built by Retro built games is that you can create whatever kind of machine you really want.
 
  ### Components, subcomponents needed for design
 •	DC motor
@@ -81,23 +81,24 @@ There is a reason even used vending machines tend to sell for surprisingly high 
 •	Solar cell
 •	Battery (for storage)
 •	Chasis
-•	WiFiadapter
+•	wifi adapter
 •	360 rotation servo motor 
 •	Micro-Speaker
 
 ### Working Principle 
 
-DC motor:Working principle of a DC motor. A motor is an electrical machine which converts electrical energy into mechanical energy. The principle of working of a DC motor is that "whenever a current carrying conductor is placed in a magnetic field, it experiences a mechanical force".
+DC motor: Working principle of a DC motor. A motor is an electrical machine which converts electrical energy into mechanical energy. The principle of working of a DC motor is that "whenever a current carrying conductor is placed in a magnetic field, it experiences a mechanical force".
 
-Ardunio:The Arduino Uno board is a microcontroller based on the ATmega328. It has 14 digital input/output pins in which 6 can be used as PWM outputs, a 16 MHz ceramic resonator, an ICSP header, a USB connection, 6 analog inputs, a power jack and a reset button. This contains all the required support needed for microcontroller.
+Ardunio: The Arduino Uno board is a microcontroller based on the ATmega328. It has 14 digital input/output pins in which 6 can be used as PWM outputs, a 16 MHz ceramic resonator, an ICSP header, a USB connection, 6 analog inputs, a power jack, and a reset button. This contains all the required support needed for a microcontroller.
 
-Solar cell: When light reaches the p-n junction, the light photons can easily enter in the junction, through very thin p-type layer. The light energy, in the form of photons, supplies sufficient energy to the junction to create a number of electron-hole pairs.
+Solar cell: When light reaches the p-n junction, the light photons can easily enter in the junction, through the very thin p-type layer. The light energy, in the form of photons, supplies sufficient energy to the junction to create a number of electron-hole pairs.
 
-Wifi adapter:Wi-Fi is a high speed internet connection and network connection without use of any cables or wires. The wireless network is operating three essential elements that are radio signals, antenna and router. The radio waves are keys which make the Wi-Fi networking possible.
+Wifi adapter: Wi-Fi is a high-speed internet connection and network connection without the use of any cables or wires. The wireless network is operating three essential elements that are radio signals, antenna, and router. The radio waves are keys which make the Wi-Fi networking possible.
 
-Servo motor:A servo motor is an electrical device which can push or rotate an object with great precision. If you want to rotate and object at some specific angles or distance, then you use servo motor. It is just made up of simple motor which run through servo mechanism. If motor is used is DC powered then it is called DC servo motor, and if it is AC powered motor then it is called AC servo motor. We can get a very high torque servo motor in a small and light weight packages. Doe to these features they are being used in many applications like toy car
+Servo motor: A servo motor is an electrical device which can push or rotate an object with great precision. If you want to rotate an object at some specific angles or distance, then you use a servo motor. It is just made up of the simple motor which runs through servo mechanism. If the motor is used is DC powered then it is called DC servo motor, and if it is AC powered motor then it is called AC servo motor. We can get a very high torque servo motor in small and light weight packages. Due to these features, they are being used in many applications like a toy car
 
-Battery:A battery is a device, which consists of a various voltaic cells. Each voltaic cell consists of two half cells connected in series by a conductive electrolyte holding anions and cat ions. One half-cell includes electrolyte and the electrode to which anions move, i.e. the anode or negative electrode; the other half-cell includes electrolyte and the electrode to which cat ions move, i.e. the cathode or positive electrode.
+Battery: A battery is a device, which consists of various voltaic cells. Each voltaic cell consists of two half cells connected in series by a conductive electrolyte holding anions and cations. One half-cell includes electrolyte and the electrode to which anions move, i.e. the anode or negative electrode; the other half-cell includes electrolyte and the electrode to which cations move, i.e. the cathode or positive electrode.
+
 
 
 
