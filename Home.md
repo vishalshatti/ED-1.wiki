@@ -55,6 +55,8 @@ The existing solutions to the problem are
 Figure 1 wifi controlled tanker
 Wifi controlled tanker designed by aertsla a student of Chicago state university, The tanker enables the user to control it via wifi connection and has a webcam attached to it to get the better perspective, Webcam is via USB connected to the wireless router and also Arduino is connected via a level shifter to the wireless router.
 
+![2](https://user-images.githubusercontent.com/42631666/46335442-1c9e9c80-c645-11e8-9661-469814aa3a8f.PNG)
+
 
 RC NERF TANK
 
