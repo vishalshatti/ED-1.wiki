@@ -44,7 +44,7 @@ The development of the missile launching system can be other materials such as s
 Here the making of missile launching system is in a unique way because here we can develop by using some of the materials which are common such as plywood, glue gun, DC motor, gear motor(35 rpm), nichrome wires and the unique material is legs where children use to play as a sake of time pass here we can create missile launching system.
 
 9) https://youtu.be/ajiCNTFyazw
-The developed of missile launching system in thus is developed by using the certain material such as Legos, remote controller, Dc motor, gear motor, gear motor (rpm), plywood, glue gun,  wires. 
+The developed of missile launching system in thus is developed by using the specific material such as Legos, remote controller, Dc motor, gear motor, gear motor (rpm), plywood, glue gun,  wires. 
 
 
 # Existing solution: 
@@ -56,29 +56,29 @@ Figure 1 wifi controlled tanker
 
 Wifi controlled tanker designed by aertsla a student of Chicago state university, The tanker enables the user to control it via wifi connection and has a webcam attached to it to get the better perspective, Webcam is via USB connected to the wireless router and also Arduino is connected via a level shifter to the wireless router.
 
-RC NERF TANK
+## RC NERF TANK
 
 ![3](https://user-images.githubusercontent.com/42631666/46335017-c7ae5680-c643-11e8-9957-cf78bec3712e.PNG)
 Figure 2 RC nerf tank
 
 The design is of full body metal,it is a full RC motion nerf tank,it is powered by a single solar panel,it also has a wireless camera which is powered by  a 9V battery as well as the solar panel,it has been mounted by a servo to the gun with a small aluminum mount and tapped threads directly into the neoplastic, so that the servo easily pulls the trigger.
-INFRARED FIGHTING TANK.
 
 
+## INFRARED FIGHTING TANK.
 
- 
+![4](https://user-images.githubusercontent.com/42631666/46336455-7bb1e080-c648-11e8-9abd-3f558bca252f.PNG)
 Figure 3 INFRARED FIGHTING TANK
 
-This project is to make two infrared fighting tanks with Starter Robot Kits, some mechanical parts, and electric modules. They are controlled with the 2.4G wireless joystick. In this the IR acts as the mode of communication between the user and the tanker, using IR is the most unique method for communication between user and machine
+This project is to make two infrared fighting tanks with Starter Robot Kits, some mechanical parts, and electric modules. They are controlled with the 2.4G wireless joystick. In this the IR acts as the mode of communication between the user and the tanker, using IR is the unique method for communication between user and machine.
+
+
 PITANK - A WEB CONTROLLED TANK WITH CANNON AND LIVE VIDEO STREAM.
 
 
-
- 
 Figure 4 PITANK - A WEB CONTROLLED TANK WITH CANNON AND LIVE VIDEO STREAM
 
 The PiTank is a web controller tank built for a competition at robotics club. Its main projectile is ping pong balls (up to 3m). The firing mechanism is based on a spud gun. The PiTank is controlled using a web browser and is capable of real-time video streaming. It is powered by a Raspberry Pi and an Arduino, along with a few other components.
-There is a reason even used vending machines tend to sell for surprisingly high prices: they’re neat. Most of us have fond memories of the goodies we would get from vending machines when we were kids and our parents were generous enough to give us a quarter. Mechatronics is the intersection of mechanical engineering, electrical engineering and programming, and few machines embody the discipline more than the humble vending machine. There is a kit from retro built games; you can construct an actual four choice coin-operated vending machine yourself for far less money than a used machine from a dirty truck stop. The frame of the kit is made of laser-cut plywood. For those who are in carpentry. We must even take the time to ensure that the good side of the plywood is the side that faces out. The kit also includes hardware which we need to assemble the frame of the vending machine and an LCD display information to the hungry ones. However, we need to provide the electronics and other hardware to finish to build. That includes a microcontroller and motors or servos. The great thing about kit built by Retro built games is that you can create whatever kind of machine you really want.
+There is a reason even used vending machines tend to sell for surprisingly high prices: they’re neat. Most of us have fond memories of the goodies we would get from vending machines when we were kids and our parents were generous enough to give us a quarter. Mechatronics is the intersection of mechanical engineering, electrical engineering, and programming, and few machines embody the discipline more than the humble vending machine. There is a kit from retro built games; you can construct an actual four choice coin-operated vending machine yourself for far less money than a used machine from a dirty truck stop. The frame of the kit is made of laser-cut plywood. For those who are in carpentry. We must even take the time to ensure that the good side of the plywood is the side that faces out. The kit also includes hardware which we need to assemble the frame of the vending machine and an LCD display information to the hungry ones. However, we need to provide the electronics and other hardware to finish to build. That includes a microcontroller and motors or servos. The great thing about kit built by Retro built games is that you can create whatever kind of machine you really want.
 
  ### Components, subcomponents needed for design
 •	DC motor
