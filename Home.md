@@ -75,6 +75,7 @@ This project is to make two infrared fighting tanks with Starter Robot Kits, som
 PITANK - A WEB CONTROLLED TANK WITH CANNON AND LIVE VIDEO STREAM.
 
 
+![5](https://user-images.githubusercontent.com/42631666/46336857-95075c80-c649-11e8-92d7-814058c7aa7b.PNG)
 Figure 4 PITANK - A WEB CONTROLLED TANK WITH CANNON AND LIVE VIDEO STREAM
 
 The PiTank is a web controller tank built for a competition at robotics club. Its main projectile is ping pong balls (up to 3m). The firing mechanism is based on a spud gun. The PiTank is controlled using a web browser and is capable of real-time video streaming. It is powered by a Raspberry Pi and an Arduino, along with a few other components.
